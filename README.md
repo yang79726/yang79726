@@ -1,26 +1,21 @@
-# Hi, I'm Xufeng Liu (刘旭峰) 👋
+# Hi, I'm Xufeng Liu 
 
-🎓 **B.S. Candidate in Geographic Information Science** @ **Lanzhou University (兰州大学)**  
-📡 **Minor in Communications Engineering** · `GPA: 4.04 / 5.0 (90.40) | Rank: 2/34`  
-🌐 **Personal Website**: [yang79726.github.io/liuxufeng](https://yang79726.github.io/liuxufeng/) · ✉️ `liuxf2023@lzu.edu.cn`
+**B.S. Candidate in Geographic Information Science** @ **Lanzhou University (兰州大学)**  
+**Minor in Communications Engineering** · `GPA: 4.04 / 5.0 (90.40) | Rank: 2/34`  
+**Personal Website**: [yang79726.github.io/liuxufeng](https://yang79726.github.io/liuxufeng/) · ✉️ `liuxf2023@lzu.edu.cn`
 
 ---
 
-### 🔬 Research & Engineering Focus
+###  Research & Engineering Focus
 - **Remote Sensing & Spatiotemporal Modeling**: Multi-source satellite inversion (MODIS / Landsat / LiDAR), Google Earth Engine (GEE) cloud pipelines, and oasis/urban thermal environment dynamics.
 - **Interpretable Machine Learning**: XGBoost / LightGBM / Random Forest combined with SHAP attribution and dynamic risk modeling.
 - **Interdisciplinary Signal Thinking**: Connecting electromagnetic spectral sensing, Fourier analysis, and CDMA/PRN positioning principles with spatial information science.
 - **Local-First & Privacy-Preserving Software**: Designing client-side analytical tools that keep user data strictly on-device.
 
----
-
-### 📄 Selected Publication
-- **Liu, X. (2026).** *Interpretable Dynamic Prediction and Risk Assessment of Filtered-Water Turbidity in a Drinking Water Treatment Plant.* *Academic Journal of Science and Technology*, 21(2), 30–37.  
-  🔗 [DOI: 10.54097/9a72dd97](https://doi.org/10.54097/9a72dd97) · 💻 [Code & LaTeX Source](https://github.com/yang79726/filtered-water-turbidity-analysis)
 
 ---
 
-### 🚀 Featured Open-Source Projects
+###  Featured Open-Source Projects
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -32,7 +27,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 - **Languages**: Python, R, TypeScript / JavaScript, C
 - **Geo / Remote Sensing**: Google Earth Engine, GeoPandas, ArcGIS / ArcMap, ENVI
 - **Data & ML**: Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, SHAP, Streamlit, FastAPI
