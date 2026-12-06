@@ -2,7 +2,7 @@
 
 **B.S. Candidate in Geographic Information Science** @ **Lanzhou University (兰州大学)**  
 **Minor in Communications Engineering** · `GPA: 4.04 / 5.0 (90.40) | Rank: 2/34`  
-**Personal Website**: [yang79726.github.io/liuxufeng](https://yang79726.github.io/liuxufeng/) · ✉️ `liuxf2023@lzu.edu.cn`
+**Personal Website**: [yang79726.github.io/liuxufeng](https://yang79726.github.io/liuxufeng/) ·  `yang79726@gmail.com`
 
 ---
 
